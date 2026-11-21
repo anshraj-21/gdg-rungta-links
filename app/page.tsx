@@ -5,11 +5,11 @@ import { ArrowUpRight, CalendarDays, Github, Instagram, Linkedin, MessageCircle,
 
 const links = [
   {
-    label: 'Side Quest : Build with AI Creative Lab',
-    meta: 'Side Quest is a hands-on "Build with AI" experience that explores a simple question : What would people create if they were...',
+    label: 'BORN UP X GDG RU',
+    meta: 'Industry session with BORN.LIVE on digital identity, NFC, Bornathon, and Minds AI. 25 Nov at Rungta University Auditorium.',
     icon: CalendarDays,
     featured: true,
-    href: 'https://gdg.community.dev/events/details/google-gdg-on-campus-rungta-international-skills-university-bhilai-india-presents-side-quest-build-with-ai-creative-lab/',
+    href: 'https://docs.google.com/forms/d/e/1FAIpQLSebTIkWuXyQt1CFWTW-QSJ6DCV33TUVEP3PpCrLohhAOF4MdQ/viewform',
   },
   {
     label: 'Google Cloud - Learn with Communities',
