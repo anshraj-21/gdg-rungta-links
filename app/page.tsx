@@ -5,11 +5,11 @@ import { ArrowUpRight, CalendarDays, Github, Instagram, Linkedin, MessageCircle,
 
 const links = [
   {
-    label: 'BORN UP X GDG RU',
-    meta: 'Industry session with BORN.LIVE on digital identity, NFC, Bornathon, and Minds AI. 25 Nov at Rungta University Auditorium.',
+    label: 'PromptWars X GDG Rungta University',
+    meta: 'PromptWars is an immersive, one-day, offline hackathon designed around the future of AI-powered software development and Vibe Coding',
     icon: CalendarDays,
     featured: true,
-    href: 'https://docs.google.com/forms/d/e/1FAIpQLSebTIkWuXyQt1CFWTW-QSJ6DCV33TUVEP3PpCrLohhAOF4MdQ/viewform',
+    href: 'https://hack2skill.com/event/promptwars-x-gdg-rungta',
   },
   {
     label: 'Google Cloud - Learn with Communities',
