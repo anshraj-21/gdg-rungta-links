@@ -5,7 +5,7 @@ import { ArrowUpRight, CalendarDays, Github, Instagram, Linkedin, MessageCircle,
 
 const links = [
   {
-    label: 'PromptWars X GDG Rungta University',
+    label: 'PromptWars X Rungta University',
     meta: 'PromptWars is an immersive, one-day, offline hackathon designed around the future of AI-powered software development and Vibe Coding',
     icon: CalendarDays,
     featured: true,
